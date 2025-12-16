@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "537899638264",
+    "firebase_url": "https://cuoiky-a7243-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "cuoiky-a7243",
+    "storage_bucket": "cuoiky-a7243.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537899638264:android:0c0842ec5a21b97ade4a0d",
+        "android_client_info": {
+          "package_name": "com.example.dacs3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFHC8XWFlvZJfxR5S5zVIMu-z-QHvPlak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537899638264:android:88b2df8e7ed24814de4a0d",
+        "android_client_info": {
+          "package_name": "com.example.pinkystudio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFHC8XWFlvZJfxR5S5zVIMu-z-QHvPlak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537899638264:android:cf1f59fbc0a34dc1de4a0d",
+        "android_client_info": {
+          "package_name": "com.example.traveltour"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFHC8XWFlvZJfxR5S5zVIMu-z-QHvPlak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
